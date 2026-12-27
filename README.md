@@ -8,8 +8,7 @@ ARC is a free, fast, and modern Apple TV remote app for macOS.
 - Premium dark interface
 - Free for everyone
 
-## Status
-🚧 Public release coming soon.
+## Status Public released 
 
 ## Disclaimer
 ARC is an independent project and is not affiliated with Apple Inc.
